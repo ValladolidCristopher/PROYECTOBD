@@ -25,6 +25,7 @@ proyectoBD/
 |   |-- DER_Etapa_2.mmd
 |   `-- DER_Etapa_2.png
 |-- documentation/
+|   |-- Informe_Final_APA7_Nexo_Andino.docx
 |   |-- Etapa_1_Nexo_Andino.docx
 |   |-- Etapa_2_Modelo_Datos.docx
 |   |-- Etapa_3_Creacion_SQL.docx
@@ -66,6 +67,8 @@ El script 09 comprueba la estructura, los datos de muestra, la integridad y los 
 
 La guía de exposición está en `documentation\Etapa_10_Guion_Exposicion.docx`. Incluye el guion, consultas de demostración y 15 preguntas con respuestas. La conexión entre dos computadoras debe marcarse como pendiente hasta probarla desde PC 2 en una red autorizada.
 
+El informe integral del proyecto en formato APA 7 está en `documentation\Informe_Final_APA7_Nexo_Andino.docx`. Completa los campos editables de estudiante, programa, universidad, asignatura y docente antes de entregarlo.
+
 ## GitHub
 
 GitHub almacena los archivos fuente, la documentación y el historial de cambios; no aloja una instancia de SQL Server ni sustituye un respaldo. Antes de publicar, revisa `git status` y confirma que no se agregaron contraseñas, archivos de configuración locales, direcciones IP privadas ni archivos `.bak`.
@@ -80,15 +83,22 @@ git add README.md .gitignore database scripts diagrams documentation backups/REA
 git status
 ```
 
-Inspecciona la lista antes de crear un commit. En GitHub, crea un repositorio vacío (sin README, `.gitignore` ni licencia inicial, porque ya existen en el proyecto). Después de crear el commit local, enlaza el remoto y publica la rama:
+El repositorio remoto configurado para este proyecto es `https://github.com/ValladolidCristopher/PROYECTOBD`. Para obtener una copia en cada laptop, abre esa dirección en GitHub y usa **Code > Download ZIP**, o ejecuta:
 
 ```powershell
-git branch -M main
-git remote add origin https://github.com/<usuario>/<repositorio>.git
-git push -u origin main
+git clone https://github.com/ValladolidCristopher/PROYECTOBD.git
 ```
 
-Reemplaza los marcadores por el repositorio propio. Autentícate mediante el flujo oficial de GitHub o Git Credential Manager; no pongas contraseñas ni tokens en la URL. Sigue también las políticas del curso.
+Para publicar cambios desde una copia ya clonada, revisa `git status`, agrega solo los archivos del proyecto, crea el commit y ejecuta `git push origin main`. Autentícate mediante el flujo oficial de GitHub o Git Credential Manager; no pongas contraseñas ni tokens en la URL. Si el repositorio es privado, inicia sesión con una cuenta autorizada.
+
+### Obtener el proyecto en las laptops
+
+Abre el repositorio en GitHub desde cada laptop y selecciona **Code > Download ZIP**. Extrae el ZIP en una carpeta local; SSMS no ejecuta archivos desde el navegador de GitHub. Si Git está instalado, clona la dirección indicada arriba.
+
+### Qué ejecutar en cada equipo
+
+- **Laptop 1 (servidor):** ejecuta una sola vez `database\01_Crear_Base_Datos.sql` a `database\07_Crear_Procedimientos.sql`, en ese orden, desde SSMS conectado a la instancia local que alojará la base. Después ejecuta `scripts\09_Pruebas_Sistema.sql`. No vuelvas a ejecutar `02_Crear_Tablas.sql` ni `04_Insertar_Datos.sql` sobre una base ya preparada.
+- **Laptop 2 (cliente):** conecta SSMS a Laptop 1 mediante `tcp:<IP>,<PUERTO>` y ejecuta `scripts\05_Consultas_Analisis.sql` para hacer consultas. No ejecutes desde el cliente los scripts `database\01` a `database\07`: alterarían la instancia remota. Tampoco ejecutes allí el script 09, que contiene pruebas de restricciones con permisos adicionales.
 
 ## Red y acceso remoto
 
