@@ -1,0 +1,10 @@
+erDiagram
+    CLIENTE ||--o{ VENTA : realiza
+    EMPLEADO ||--o{ VENTA : atiende
+    VENTA ||--o{ DETALLE_VENTA : contiene
+    PRODUCTO ||--o{ DETALLE_VENTA : se_vende_en
+    CATEGORIA ||--o{ PRODUCTO : clasifica
+    PROVEEDOR ||--o{ COMPRA : suministra
+    EMPLEADO ||--o{ COMPRA : registra
+    COMPRA ||--o{ DETALLE_COMPRA : contiene
+    PRODUCTO ||--o{ DETALLE_COMPRA : se_compra_en

@@ -1,0 +1,25 @@
+# SQL Server backups and database files
+*.bak
+*.trn
+*.mdf
+*.ndf
+*.ldf
+
+# Local credentials and developer-specific settings
+.env
+.env.*
+*.user
+*.suo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Editor folders
+.vs/
+.vscode/
