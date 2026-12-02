@@ -25,6 +25,8 @@ proyectoBD/
 |   |-- DER_Etapa_2.mmd
 |   `-- DER_Etapa_2.png
 |-- documentation/
+|   |-- Exposicion_Nexo_Andino_SQL_Completo.pptx
+|   |-- Guion_Oral_Exposicion_3_Personas_SQL_Completo.docx
 |   |-- Informe_Final_APA7_Nexo_Andino.docx
 |   |-- Etapa_1_Nexo_Andino.docx
 |   |-- Etapa_2_Modelo_Datos.docx
@@ -66,6 +68,8 @@ Abre cada archivo en SSMS y ejecútalo con **F5**. Ejecuta el script 02 y el 04 
 El script 09 comprueba la estructura, los datos de muestra, la integridad y los reportes. Ejecútalo después de crear todos los objetos y cargar los datos; no inserta filas permanentes.
 
 La guía de exposición está en `documentation\Etapa_10_Guion_Exposicion.docx`. Incluye el guion, consultas de demostración y 15 preguntas con respuestas. La conexión entre dos computadoras debe marcarse como pendiente hasta probarla desde PC 2 en una red autorizada.
+
+La presentación para exponer está en `documentation\Exposicion_Nexo_Andino_SQL_Completo.pptx`. Incluye el contexto de la empresa, el problema y los objetivos, las nueve tablas, sus funciones, vistas, procedimientos, consultas SQL, resultados y conclusiones en la última diapositiva. El guion oral repartido entre tres personas, con tiempos aproximados y transiciones, está en `documentation\Guion_Oral_Exposicion_3_Personas_SQL_Completo.docx`.
 
 El informe integral del proyecto en formato APA 7 está en `documentation\Informe_Final_APA7_Nexo_Andino.docx`. Completa los campos editables de estudiante, programa, universidad, asignatura y docente antes de entregarlo.
 
