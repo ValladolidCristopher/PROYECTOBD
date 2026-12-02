@@ -27,7 +27,7 @@ proyectoBD/
 |-- documentation/
 |   |-- Exposicion_Nexo_Andino_SQL_Completo.pptx
 |   |-- Guion_Oral_Exposicion_3_Personas_SQL_Completo.docx
-|   |-- Informe_Final_APA7_Nexo_Andino.docx
+|   |-- Informe_Final_APA7_Nexo_Andino_Integral.docx
 |   |-- Etapa_1_Nexo_Andino.docx
 |   |-- Etapa_2_Modelo_Datos.docx
 |   |-- Etapa_3_Creacion_SQL.docx
@@ -67,17 +67,17 @@ Abre cada archivo en SSMS y ejecútalo con **F5**. Ejecuta el script 02 y el 04 
 
 El script 09 comprueba la estructura, los datos de muestra, la integridad y los reportes. Ejecútalo después de crear todos los objetos y cargar los datos; no inserta filas permanentes.
 
-La guía de exposición está en `documentation\Etapa_10_Guion_Exposicion.docx`. Incluye el guion, consultas de demostración y 15 preguntas con respuestas. La conexión entre dos computadoras debe marcarse como pendiente hasta probarla desde PC 2 en una red autorizada.
+La guía de exposición está en `documentation\Etapa_10_Guion_Exposicion.docx`. Incluye el guion, consultas de demostración y 15 preguntas con respuestas. La conexión entre las dos laptops se verificó desde el equipo cliente con consultas a la base del servidor.
 
 La presentación para exponer está en `documentation\Exposicion_Nexo_Andino_SQL_Completo.pptx`. Incluye el contexto de la empresa, el problema y los objetivos, las nueve tablas, sus funciones, vistas, procedimientos, consultas SQL, resultados y conclusiones en la última diapositiva. El guion oral repartido entre tres personas, con tiempos aproximados y transiciones, está en `documentation\Guion_Oral_Exposicion_3_Personas_SQL_Completo.docx`.
 
-El informe integral del proyecto en formato APA 7 está en `documentation\Informe_Final_APA7_Nexo_Andino.docx`. Completa los campos editables de estudiante, programa, universidad, asignatura y docente antes de entregarlo.
+El informe integral del proyecto en formato APA 7 está en `documentation\Informe_Final_APA7_Nexo_Andino_Integral.docx`. Incluye portada, índice y explicación del modelo, las nueve tablas, los objetos SQL, las consultas, las pruebas y la configuración prevista para la conexión. Completa los campos editables de estudiante, programa, universidad, asignatura y docente antes de entregarlo.
 
 ## GitHub
 
 GitHub almacena los archivos fuente, la documentación y el historial de cambios; no aloja una instancia de SQL Server ni sustituye un respaldo. Antes de publicar, revisa `git status` y confirma que no se agregaron contraseñas, archivos de configuración locales, direcciones IP privadas ni archivos `.bak`.
 
-Los archivos `.bak`, `.trn`, `.mdf` y `.ldf` están excluidos en `.gitignore`. Guarda los respaldos en un medio autorizado y separado del repositorio. Revisa `backups\README.md` para los pasos de respaldo y restauración.
+Los archivos `.bak`, `.trn`, `.mdf` y `.ldf` están excluidos en `.gitignore`. Se generó un respaldo `.bak` y se verificó su restauración; conserva el archivo en un medio autorizado y separado del repositorio. Revisa `backups\README.md` para los pasos de respaldo y restauración.
 
 Ejemplo para preparar un repositorio local y revisar qué se incluirá:
 
@@ -106,4 +106,4 @@ Abre el repositorio en GitHub desde cada laptop y selecciona **Code > Download Z
 
 ## Red y acceso remoto
 
-La conexión remota entre dos computadoras requiere autorización, TCP/IP, un puerto permitido y una regla de firewall limitada a la IP cliente. No expongas SQL Server a Internet. La guía `documentation\Etapa_7_Conexion_Dos_Computadoras.docx` incluye pasos separados para configurar y probar Laptop 1 (servidor) y Laptop 2 (cliente), además de verificaciones con TI, errores comunes y limpieza posterior. La conexión sigue pendiente hasta probarla en la red universitaria autorizada.
+La conexión remota entre dos computadoras requiere autorización, TCP/IP, un puerto permitido y una regla de firewall limitada a la IP cliente. No expongas SQL Server a Internet. La conexión de Laptop 2 a Laptop 1 se probó en la red utilizada para la exposición y se ejecutaron consultas remotas. La guía `documentation\Etapa_7_Conexion_Dos_Computadoras.docx` documenta la configuración, las comprobaciones y la resolución de errores. Si se usa otra red, se debe conservar la autorización y verificar sus reglas particulares antes de conectarse.
